@@ -1,0 +1,20 @@
+{
+    "name": "rodolfo/codigoslivres",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/",
+            "assets\\": "assets/"
+        },
+        "files": [
+            "router/router.php",
+            "app/Helpers/Utils.php",
+            "app/Database/connection.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "José Rodolfo"
+        }
+    ],
+    "require": {}
+}
